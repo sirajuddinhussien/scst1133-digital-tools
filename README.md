@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, Mohamad Sirajuddin Hussien Bin Alminraz 👋
+# Mohamad Sirajuddin Hussien Bin Alminraz 👋
 
 ### Year 1 · Bachelor in Computer Science (Data Engineering)
 **Universiti Teknologi Malaysia (UTM)** 🇲🇾
